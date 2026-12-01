@@ -36012,7 +36012,9 @@
         "https://item-shopping.c.yimg.jp/i/j/yukaiya_gar-25-01-tg_1_d_20261201115026",
         "https://item-shopping.c.yimg.jp/i/j/yukaiya_gar-25-01-tg_2_d_20261201115026"
       ],
-      "registeredAt": "2026-12-01"
+      "registeredAt": "2026-12-01",
+      "status": "ignore_child",
+      "updatedAt": "2026-12-01T07:34:18.461Z"
     },
     "gar-25-02": {
       "reviewHistory": {
@@ -36137,7 +36139,9 @@
         "https://item-shopping.c.yimg.jp/i/j/yukaiya_gar-25-01-cab-tg_1_d_20261201114946",
         "https://item-shopping.c.yimg.jp/i/j/yukaiya_gar-25-01-cab-tg_2_d_20261201114946"
       ],
-      "registeredAt": "2026-12-01"
+      "registeredAt": "2026-12-01",
+      "status": "ignore_child",
+      "updatedAt": "2026-12-01T07:34:17.386Z"
     },
     "gar-25-03": {
       "reviewHistory": {
@@ -36337,7 +36341,7 @@
   "platform": "yahoo",
   "shopId": "yukaiya",
   "sellerId": "yukaiya",
-  "savedAt": "2026-12-01T07:34:03.898Z",
+  "savedAt": "2026-12-01T07:34:21.467Z",
   "lastAutoFetch": "2026-12-01T07:29:28Z",
   "lastCsvFile": "data202612011011.csv",
   "counts": {
