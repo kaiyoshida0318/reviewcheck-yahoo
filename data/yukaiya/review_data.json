@@ -10982,8 +10982,8 @@
         "2026-11-27T16:51:14+09:00"
       ],
       "registeredAt": "2026-09-29",
-      "status": "ignore",
-      "updatedAt": "2026-09-30T07:46:01.517Z"
+      "status": "normal",
+      "updatedAt": "2026-12-01T02:26:18.233Z"
     },
     "wat-18-22": {
       "reviewHistory": {
@@ -35625,7 +35625,7 @@
   "platform": "yahoo",
   "shopId": "yukaiya",
   "sellerId": "yukaiya",
-  "savedAt": "2026-12-01T02:24:50.273Z",
+  "savedAt": "2026-12-01T02:26:21.242Z",
   "lastAutoFetch": "2026-11-30T03:10:55Z",
   "lastCsvFile": "data202611300938.csv",
   "counts": {
