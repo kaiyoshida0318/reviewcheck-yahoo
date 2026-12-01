@@ -35332,7 +35332,9 @@
         "https://item-shopping.c.yimg.jp/i/j/yukaiya_foot-23-04-1set_1_d_20261126181328",
         "https://item-shopping.c.yimg.jp/i/j/yukaiya_foot-23-04-1set_2_d_20261126181328"
       ],
-      "registeredAt": "2026-11-27"
+      "registeredAt": "2026-11-27",
+      "firstStatus": "watching",
+      "updatedAt": "2026-12-01T02:28:27.842Z"
     },
     "foot-23-04-2set": {
       "reviewHistory": {
@@ -35636,7 +35638,7 @@
   "platform": "yahoo",
   "shopId": "yukaiya",
   "sellerId": "yukaiya",
-  "savedAt": "2026-12-01T02:28:20.472Z",
+  "savedAt": "2026-12-01T02:28:30.849Z",
   "lastAutoFetch": "2026-11-30T03:10:55Z",
   "lastCsvFile": "data202611300938.csv",
   "counts": {
