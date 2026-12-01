@@ -35506,7 +35506,9 @@
         "https://item-shopping.c.yimg.jp/i/j/yukaiya_si-24-03-40set_1_d_20261127165204",
         "https://item-shopping.c.yimg.jp/i/j/yukaiya_si-24-03-40set_2_d_20261127165205"
       ],
-      "registeredAt": "2026-11-28"
+      "registeredAt": "2026-11-28",
+      "status": "ignore_child",
+      "updatedAt": "2026-12-01T02:26:32.668Z"
     },
     "si-24-03-60set": {
       "reviewHistory": {
@@ -35549,7 +35551,9 @@
         "https://item-shopping.c.yimg.jp/i/j/yukaiya_si-24-03-60set_1_d_20261127165417",
         "https://item-shopping.c.yimg.jp/i/j/yukaiya_si-24-03-60set_2_d_20261127165417"
       ],
-      "registeredAt": "2026-11-28"
+      "registeredAt": "2026-11-28",
+      "status": "ignore_child",
+      "updatedAt": "2026-12-01T02:26:34.024Z"
     }
   },
   "storeReviewHistory": {
@@ -35625,7 +35629,7 @@
   "platform": "yahoo",
   "shopId": "yukaiya",
   "sellerId": "yukaiya",
-  "savedAt": "2026-12-01T02:26:21.242Z",
+  "savedAt": "2026-12-01T02:26:37.032Z",
   "lastAutoFetch": "2026-11-30T03:10:55Z",
   "lastCsvFile": "data202611300938.csv",
   "counts": {
