@@ -36094,7 +36094,9 @@
         "https://item-shopping.c.yimg.jp/i/j/yukaiya_gar-25-01-cab_1_d_20261201114810",
         "https://item-shopping.c.yimg.jp/i/j/yukaiya_gar-25-01-cab_2_d_20261201114811"
       ],
-      "registeredAt": "2026-12-01"
+      "registeredAt": "2026-12-01",
+      "status": "ignore_child",
+      "updatedAt": "2026-12-01T07:34:00.881Z"
     },
     "gar-25-01-cab-tg": {
       "reviewHistory": {
@@ -36335,7 +36337,7 @@
   "platform": "yahoo",
   "shopId": "yukaiya",
   "sellerId": "yukaiya",
-  "savedAt": "2026-12-01T07:29:49.316Z",
+  "savedAt": "2026-12-01T07:34:03.898Z",
   "lastAutoFetch": "2026-12-01T07:29:28Z",
   "lastCsvFile": "data202612011011.csv",
   "counts": {
