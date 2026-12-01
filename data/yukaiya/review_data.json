@@ -36223,7 +36223,9 @@
         "https://item-shopping.c.yimg.jp/i/j/yukaiya_gar-25-02-set_1_d_20261201120643",
         "https://item-shopping.c.yimg.jp/i/j/yukaiya_gar-25-02-set_2_d_20261201120643"
       ],
-      "registeredAt": "2026-12-01"
+      "registeredAt": "2026-12-01",
+      "status": "ignore_child",
+      "updatedAt": "2026-12-01T07:34:23.373Z"
     },
     "gar-25-03-set": {
       "reviewHistory": {
@@ -36264,7 +36266,9 @@
         "https://item-shopping.c.yimg.jp/i/j/yukaiya_gar-25-03-set_1_d_20261201122331",
         "https://item-shopping.c.yimg.jp/i/j/yukaiya_gar-25-03-set_2_d_20261201122332"
       ],
-      "registeredAt": "2026-12-01"
+      "registeredAt": "2026-12-01",
+      "status": "ignore_child",
+      "updatedAt": "2026-12-01T07:34:25.613Z"
     }
   },
   "storeReviewHistory": {
@@ -36341,7 +36345,7 @@
   "platform": "yahoo",
   "shopId": "yukaiya",
   "sellerId": "yukaiya",
-  "savedAt": "2026-12-01T07:34:21.467Z",
+  "savedAt": "2026-12-01T07:34:28.624Z",
   "lastAutoFetch": "2026-12-01T07:29:28Z",
   "lastCsvFile": "data202612011011.csv",
   "counts": {
