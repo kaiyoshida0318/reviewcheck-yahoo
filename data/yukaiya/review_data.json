@@ -35288,7 +35288,9 @@
         "https://item-shopping.c.yimg.jp/i/j/yukaiya_si-23-09-hue_1_d_20261125144943",
         "https://item-shopping.c.yimg.jp/i/j/yukaiya_si-23-09-hue_2_d_20261125144943"
       ],
-      "registeredAt": "2026-11-26"
+      "registeredAt": "2026-11-26",
+      "status": "ignore_child",
+      "updatedAt": "2026-12-01T02:28:50.208Z"
     },
     "foot-23-04-1set": {
       "reviewHistory": {
@@ -35638,7 +35640,7 @@
   "platform": "yahoo",
   "shopId": "yukaiya",
   "sellerId": "yukaiya",
-  "savedAt": "2026-12-01T02:28:30.849Z",
+  "savedAt": "2026-12-01T02:28:53.215Z",
   "lastAutoFetch": "2026-11-30T03:10:55Z",
   "lastCsvFile": "data202611300938.csv",
   "counts": {
