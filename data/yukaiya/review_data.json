@@ -29082,12 +29082,13 @@
       ],
       "registeredAt": "2026-10-15",
       "firstStatus": "acquired",
-      "updatedAt": "2026-12-09T01:48:13.535Z",
+      "updatedAt": "2026-12-09T02:13:48.639Z",
       "denreiManual": {
         "v": "reflected",
         "at": "registered"
       },
-      "secondStatus": "kmv5zao37"
+      "secondStatus": "changing",
+      "onScreenCount": 3
     },
     "si-25-01-60set": {
       "reviewHistory": {
@@ -39612,7 +39613,7 @@
   "platform": "yahoo",
   "shopId": "yukaiya",
   "sellerId": "yukaiya",
-  "savedAt": "2026-12-09T02:11:52.504Z",
+  "savedAt": "2026-12-09T02:13:51.653Z",
   "lastAutoFetch": "2026-12-09T02:09:40Z",
   "lastCsvFile": "控え:data202612081015.csv",
   "counts": {
