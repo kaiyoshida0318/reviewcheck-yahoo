@@ -31334,8 +31334,9 @@
       ],
       "registeredAt": "2026-10-27",
       "firstStatus": "ready",
-      "updatedAt": "2026-12-09T02:01:15.460Z",
-      "secondStatus": "kmv5zao37"
+      "updatedAt": "2026-12-09T02:03:53.768Z",
+      "secondStatus": "changing",
+      "onScreenCount": 3
     },
     "si-26-02-2l-10set-case": {
       "reviewHistory": {
@@ -39223,7 +39224,7 @@
   "platform": "yahoo",
   "shopId": "yukaiya",
   "sellerId": "yukaiya",
-  "savedAt": "2026-12-09T02:03:46.289Z",
+  "savedAt": "2026-12-09T02:03:56.789Z",
   "lastAutoFetch": "2026-12-08T03:11:34Z",
   "lastCsvFile": "data202612081015.csv",
   "counts": {
