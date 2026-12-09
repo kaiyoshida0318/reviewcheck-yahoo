@@ -35181,8 +35181,12 @@
         "https://item-shopping.c.yimg.jp/i/j/yukaiya_si-26-07-04set_2_d_20261110181907"
       ],
       "registeredAt": "2026-11-11",
-      "firstStatus": "watching",
-      "updatedAt": "2026-11-13T03:14:59.724Z"
+      "firstStatus": "acquired",
+      "updatedAt": "2026-12-09T01:58:01.838Z",
+      "denreiManual": {
+        "v": "reflected",
+        "at": "registered"
+      }
     },
     "si-26-07-10set": {
       "reviewHistory": {
@@ -39226,7 +39230,7 @@
   "platform": "yahoo",
   "shopId": "yukaiya",
   "sellerId": "yukaiya",
-  "savedAt": "2026-12-09T01:57:56.742Z",
+  "savedAt": "2026-12-09T01:58:04.858Z",
   "lastAutoFetch": "2026-12-08T03:11:34Z",
   "lastCsvFile": "data202612081015.csv",
   "counts": {
