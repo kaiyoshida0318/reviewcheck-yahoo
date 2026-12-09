@@ -3309,8 +3309,8 @@
         "2026-11-16T16:14:49+09:00"
       ],
       "registeredAt": "2026-09-29",
-      "secondStatus": "changing",
-      "updatedAt": "2026-11-16T07:14:26.759Z",
+      "secondStatus": "changed",
+      "updatedAt": "2026-12-09T02:17:50.302Z",
       "firstStatus": "watching",
       "onScreenCount": 21
     },
@@ -3886,8 +3886,8 @@
         "2026-11-20T15:08:29+09:00"
       ],
       "registeredAt": "2026-09-29",
-      "secondStatus": "changing",
-      "updatedAt": "2026-11-20T06:07:34.209Z",
+      "secondStatus": "changed",
+      "updatedAt": "2026-12-09T02:17:52.952Z",
       "firstStatus": "watching",
       "onScreenCount": 16
     },
@@ -9390,8 +9390,8 @@
         "2026-11-13T14:08:34+09:00"
       ],
       "registeredAt": "2026-09-29",
-      "secondStatus": "changing",
-      "updatedAt": "2026-11-13T03:38:31.599Z",
+      "secondStatus": "changed",
+      "updatedAt": "2026-12-09T02:17:55.786Z",
       "firstStatus": "watching",
       "onScreenCount": 6
     },
@@ -39613,7 +39613,7 @@
   "platform": "yahoo",
   "shopId": "yukaiya",
   "sellerId": "yukaiya",
-  "savedAt": "2026-12-09T02:13:51.653Z",
+  "savedAt": "2026-12-09T02:17:58.806Z",
   "lastAutoFetch": "2026-12-09T02:09:40Z",
   "lastCsvFile": "控え:data202612081015.csv",
   "counts": {
