@@ -1,9 +1,23 @@
 {
-  "status": "running",
+  "status": "done",
   "requestedAt": "2026-12-09T02:17:36.777Z",
   "shop": "yukaiya",
   "version": "v0.8.62",
   "startedAt": "2026-12-09T02:20:01Z",
   "runner": "DESKTOP-23UR5L4",
-  "message": "取得中"
+  "message": "404件を取得（画像 378件）",
+  "finishedAt": "2026-12-09T02:29:43Z",
+  "result": {
+    "products": 404,
+    "images": 378,
+    "api": 379,
+    "csv": 379,
+    "new": 0,
+    "updated": 379,
+    "csv_only": 1,
+    "gone": 0,
+    "release": 0,
+    "release_csv": 0,
+    "release_api": 0
+  }
 }
