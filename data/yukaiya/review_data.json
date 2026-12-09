@@ -6574,9 +6574,13 @@
       ],
       "registeredAt": "2026-09-29",
       "secondStatus": "changing",
-      "updatedAt": "2026-11-10T02:05:03.210Z",
+      "updatedAt": "2026-12-09T01:57:20.081Z",
       "firstStatus": "watching",
-      "onScreenCount": 16
+      "onScreenCount": 16,
+      "denreiManual": {
+        "v": "reflected",
+        "at": "registered"
+      }
     },
     "ih-23-13": {
       "reviewHistory": {
@@ -39210,7 +39214,7 @@
   "platform": "yahoo",
   "shopId": "yukaiya",
   "sellerId": "yukaiya",
-  "savedAt": "2026-12-09T01:53:40.081Z",
+  "savedAt": "2026-12-09T01:57:23.089Z",
   "lastAutoFetch": "2026-12-08T03:11:34Z",
   "lastCsvFile": "data202612081015.csv",
   "counts": {
