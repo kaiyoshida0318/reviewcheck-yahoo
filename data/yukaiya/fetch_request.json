@@ -1,6 +1,9 @@
 {
-  "status": "requested",
+  "status": "running",
   "requestedAt": "2026-12-09T02:17:36.777Z",
   "shop": "yukaiya",
-  "version": "v0.8.62"
+  "version": "v0.8.62",
+  "startedAt": "2026-12-09T02:20:01Z",
+  "runner": "DESKTOP-23UR5L4",
+  "message": "取得中"
 }
