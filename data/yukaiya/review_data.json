@@ -43824,7 +43824,9 @@
         "https://item-shopping.c.yimg.jp/i/j/yukaiya_ih-21-06-set0_1_d_20261202174916",
         "https://item-shopping.c.yimg.jp/i/j/yukaiya_ih-21-06-set0_2_d_20261202174916"
       ],
-      "registeredAt": "2026-12-03"
+      "registeredAt": "2026-12-03",
+      "firstStatus": "watching",
+      "updatedAt": "2026-12-22T03:33:16.749Z"
     },
     "ih-21-06-set2": {
       "reviewHistory": {
@@ -44174,7 +44176,9 @@
         "https://item-shopping.c.yimg.jp/i/j/yukaiya_fing-25-01-l04-00_1_d_20261210164857",
         "https://item-shopping.c.yimg.jp/i/j/yukaiya_fing-25-01-l04-00_2_d_20261210164858"
       ],
-      "registeredAt": "2026-12-12"
+      "registeredAt": "2026-12-12",
+      "firstStatus": "watching",
+      "updatedAt": "2026-12-22T03:33:16.747Z"
     },
     "si-26-10-big": {
       "reviewHistory": {
@@ -44815,7 +44819,9 @@
         "https://item-shopping.c.yimg.jp/i/j/yukaiya_et-etc-26-01-2set_1_d_20261215111749",
         "https://item-shopping.c.yimg.jp/i/j/yukaiya_et-etc-26-01-2set_2_d_20261215111750"
       ],
-      "registeredAt": "2026-12-15"
+      "registeredAt": "2026-12-15",
+      "firstStatus": "watching",
+      "updatedAt": "2026-12-22T03:33:16.745Z"
     },
     "et-etc-26-01-4set": {
       "reviewHistory": {
@@ -45610,7 +45616,7 @@
   "platform": "yahoo",
   "shopId": "yukaiya",
   "sellerId": "yukaiya",
-  "savedAt": "2026-12-22T03:32:18.951Z",
+  "savedAt": "2026-12-22T03:33:19.845Z",
   "lastAutoFetch": "2026-12-22T03:12:05Z",
   "lastCsvFile": "data202612221200.csv",
   "counts": {
