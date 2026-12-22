@@ -3647,13 +3647,14 @@
       ],
       "registeredAt": "2026-09-29",
       "secondStatus": "changed",
-      "updatedAt": "2026-12-22T03:35:59.371Z",
+      "updatedAt": "2026-12-22T03:36:03.480Z",
       "firstStatus": "watching",
       "onScreenCount": 21,
       "denreiManual": {
         "v": "reflected",
         "at": "registered"
-      }
+      },
+      "selectedImageIdx": 2
     },
     "tb-23-02": {
       "reviewHistory": {
@@ -4288,9 +4289,10 @@
       ],
       "registeredAt": "2026-09-29",
       "secondStatus": "changed",
-      "updatedAt": "2026-12-09T02:17:52.952Z",
+      "updatedAt": "2026-12-22T03:36:05.355Z",
       "firstStatus": "watching",
-      "onScreenCount": 16
+      "onScreenCount": 16,
+      "selectedImageIdx": 2
     },
     "ih-22-02": {
       "reviewHistory": {
@@ -45624,7 +45626,7 @@
   "platform": "yahoo",
   "shopId": "yukaiya",
   "sellerId": "yukaiya",
-  "savedAt": "2026-12-22T03:36:02.374Z",
+  "savedAt": "2026-12-22T03:36:08.623Z",
   "lastAutoFetch": "2026-12-22T03:12:05Z",
   "lastCsvFile": "data202612221200.csv",
   "counts": {
