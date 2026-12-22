@@ -44971,7 +44971,9 @@
         "https://item-shopping.c.yimg.jp/i/j/yukaiya_si-26-01-a_1_d_20261215102500",
         "https://item-shopping.c.yimg.jp/i/j/yukaiya_si-26-01-a_2_d_20261215102500"
       ],
-      "registeredAt": "2026-12-15"
+      "registeredAt": "2026-12-15",
+      "firstStatus": "watching",
+      "updatedAt": "2026-12-22T03:33:49.510Z"
     },
     "si-26-01-ab": {
       "reviewHistory": {
@@ -45319,7 +45321,9 @@
         "https://item-shopping.c.yimg.jp/i/j/yukaiya_tape-24-02-02cm_1_d_20261215143224",
         "https://item-shopping.c.yimg.jp/i/j/yukaiya_tape-24-02-02cm_2_d_20261215143224"
       ],
-      "registeredAt": "2026-12-16"
+      "registeredAt": "2026-12-16",
+      "firstStatus": "watching",
+      "updatedAt": "2026-12-22T03:33:49.512Z"
     },
     "tape-24-02-03cm": {
       "reviewHistory": {
@@ -45616,7 +45620,7 @@
   "platform": "yahoo",
   "shopId": "yukaiya",
   "sellerId": "yukaiya",
-  "savedAt": "2026-12-22T03:33:19.845Z",
+  "savedAt": "2026-12-22T03:33:52.840Z",
   "lastAutoFetch": "2026-12-22T03:12:05Z",
   "lastCsvFile": "data202612221200.csv",
   "counts": {
