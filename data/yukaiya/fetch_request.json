@@ -1,23 +1,6 @@
 {
-  "status": "done",
-  "requestedAt": "2026-12-22T03:30:02.027Z",
+  "status": "requested",
+  "requestedAt": "2026-12-22T04:42:20.611Z",
   "shop": "yukaiya",
-  "version": "v0.8.63",
-  "startedAt": "2026-12-22T03:35:01Z",
-  "runner": "DESKTOP-23UR5L4",
-  "message": "432件を取得（画像 403件）",
-  "finishedAt": "2026-12-22T03:45:28Z",
-  "result": {
-    "products": 432,
-    "images": 403,
-    "api": 403,
-    "csv": 404,
-    "new": 0,
-    "updated": 403,
-    "csv_only": 1,
-    "gone": 0,
-    "release": 0,
-    "release_csv": 0,
-    "release_api": 0
-  }
+  "version": "v0.8.63"
 }
